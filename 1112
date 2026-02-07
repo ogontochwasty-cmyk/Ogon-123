@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1234567890 – Dietetyk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>1234567890</h1>
+        <h2>Dietetyk</h2>
+        <p>1234567890 1234567890 1234567890</p>
+    </div>
+</header>
+
+<section class="about">
+    <h3>O mnie</h3>
+    <p>
+        1234567890 1234567890 1234567890  
+        1234567890 1234567890 1234567890
+    </p>
+</section>
+
+<section class="gallery">
+    <img src="images/food1.jpg" alt="Zdrowy posiłek">
+    <img src="images/food2.jpg" alt="Zdrowy posiłek">
+    <img src="images/food3.jpg" alt="Zdrowy posiłek">
+</section>
+
+<section class="socials">
+    <h3>Znajdziesz mnie tutaj</h3>
+
+    <a href="1234567890" class="social instagram">Instagram</a>
+    <a href="1234567890" class="social facebook">Facebook</a>
+    <a href="1234567890" class="social tiktok">TikTok</a>
+    <a href="1234567890" class="social mail">E-mail</a>
+</section>
+
+<footer>
+    <p>© 1234567890</p>
+</footer>
+
+</body>
+</html>
